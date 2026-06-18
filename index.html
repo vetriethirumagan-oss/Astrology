@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vetrie Numerology Jothida Nilayam</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+
+<div>📍 Tharamangalam, Salem - 636502</div>
+
+<div>📞 9080413202 | 9865087962</div>
+
+<div>🕘 8:00 AM - 8:00 PM</div>
+
+</div>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+🔱 VETRIE NUMEROLOGY<br>
+JOTHIDA NILAYAM
+</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#services">Services</a></li>
+
+<li><a href="#calculator">Calculator</a></li>
+
+<li><a href="#appointment">Appointment</a></li>
+
+<li><a href="#faq">FAQ</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button id="langBtn">
+தமிழ் / ENGLISH
+</button>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+<div class="hero-left">
+
+<img src="appa.jpg" alt="Su. Selvaganesan">
+
+</div>
+
+<div class="hero-right">
+
+<h1>Su. Selvaganesan</h1>
+
+<h2>
+Professional Astrologer |
+Numerologist |
+Vasthu Expert
+</h2>
+
+<div class="experience">
+25+ YEARS OF EXPERIENCE
+</div>
+
+<p>
+Accurate Predictions.
+Divine Guidance.
+Better Life.
+</p>
+
+<div class="hero-services">
+
+<div>🔮 Astrology</div>
+
+<div>🔢 Numerology</div>
+
+<div>🏠 Vasthu</div>
+
+<div>👨‍👩‍👧 Consultation</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COUNTERS -->
+
+<section class="counter-section">
+
+<div class="counter-card">
+<h3>25+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="counter-card">
+<h3>5000+</h3>
+<p>Happy Clients</p>
+</div>
+
+<div class="counter-card">
+<h3>1000+</h3>
+<p>Marriage Matches</p>
+</div>
+
+<div class="counter-card">
+<h3>98%</h3>
+<p>Client Satisfaction</p>
+</div>
+
+<div class="counter-card lucky-box">
+
+<h3>Today's Lucky Number</h3>
+
+<span id="todayLucky">7</span>
+
+<p>Lucky Color : Gold</p>
+
+<p>Lucky Direction : East</p>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services" class="services">
+
+<h2>Our Services</h2>
+
+<div class="service-grid">
+
+<div class="service-card">
+
+<div class="icon">📖</div>
+
+<h3>Horoscope Reading</h3>
+
+<p>
+Detailed horoscope analysis
+and predictions.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">💑</div>
+
+<h3>Marriage Matching</h3>
+
+<p>
+Perfect matching for happy
+married life.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">🎓</div>
+
+<h3>Career Guidance</h3>
+
+<p>
+Career, education and job
+predictions.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">📈</div>
+
+<h3>Business Astrology</h3>
+
+<p>
+Business growth and success
+guidance.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">📅</div>
+
+<h3>Muhurtham Dates</h3>
+
+<p>
+Auspicious dates for all
+important events.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">🔢</div>
+
+<h3>Numerology</h3>
+
+<p>
+Name correction and lucky
+number analysis.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<div class="icon">🏠</div>
+
+<h3>Vasthu Consultation</h3>
+
+<p>
+Home & office vasthu
+solutions.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- LUCKY NUMBER CALCULATOR -->
+
+<section id="calculator" class="calculator-section">
+
+<h2>Lucky Number Calculator</h2>
+
+<div class="calculator-box">
+
+<input type="date" id="dob">
+
+<button onclick="calculateLuckyNumber()">
+Calculate
+</button>
+
+<div id="luckyResult">
+Your Lucky Number Will Appear Here
+</div>
+
+</div>
+
+</section>
+
+<!-- APPOINTMENT -->
+
+<section id="appointment" class="appointment-section">
+
+<h2>Book Appointment</h2>
+
+<form id="appointmentForm">
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+required
+>
+
+<input
+type="tel"
+id="phone"
+placeholder="Mobile Number"
+required
+>
+
+<select id="service">
+
+<option>Horoscope Reading</option>
+
+<option>Marriage Matching</option>
+
+<option>Career Guidance</option>
+
+<option>Business Astrology</option>
+
+<option>Numerology</option>
+
+<option>Vasthu Consultation</option>
+
+</select>
+
+<input
+type="date"
+id="date"
+required
+>
+
+<textarea
+id="message"
+placeholder="Message">
+</textarea>
+
+<button
+type="button"
+onclick="sendWhatsApp()"
+>
+Book Via WhatsApp
+</button>
+
+</form>
+
+</section>
+
+<!-- VISITOR COUNTER -->
+
+<section class="visitor-section">
+
+<h2>Visitor Counter</h2>
+
+<div class="visitor-box">
+
+<span id="visitorCount">
+001287
+</span>
+
+<p>Total Visitors</p>
+
+</div>
+
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section class="map-section">
+
+<h2>Our Location</h2>
+
+<iframe
+src="https://maps.google.com/maps?q=11.69705,77.96334&t=&z=15&ie=UTF8&iwloc=&output=embed"
+allowfullscreen
+loading="lazy">
+</iframe>
+
+<br><br>
+
+<a
+class="map-btn"
+target="_blank"
+href="https://maps.google.com/?q=11.69705,77.96334"
+>
+Open In Google Maps
+</a>
+
+</section>
+
+<!-- FAQ -->
+
+<section id="faq" class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="faq-item">
+
+<h3>
+What services do you provide?
+</h3>
+
+<p>
+Horoscope Reading,
+Marriage Matching,
+Numerology,
+Career Guidance,
+Business Astrology
+and Vasthu Consultation.
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+Do you provide phone consultation?
+</h3>
+
+<p>
+Yes. Phone and WhatsApp
+consultation available.
+</p>
+
+</div>
+
+<div class="faq-item">
+
+<h3>
+Working Hours?
+</h3>
+
+<p>
+8 AM to 8 PM
+(All Days).
+</p>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonial-section">
+
+<h2>Client Testimonials</h2>
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Very accurate prediction.
+Life changing guidance.
+
+</p>
+
+<h4>
+- Rajesh, Salem
+</h4>
+
+</div>
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐
+
+<p>
+
+Marriage matching was
+excellent and successful.
+
+</p>
+
+<h4>
+- Priya, Erode
+</h4>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-section">
+
+<h2>Contact Us</h2>
+
+<p>
+📞 9080413202
+</p>
+
+<p>
+📞 9865087962
+</p>
+
+<p>
+📍 15/8-1A Madha Illam,
+Vetnikaradu East,
+Jalakandapuram Main Road,
+Tharamangalam (PO),
+Salem - 636502
+</p>
+
+<p>
+🕘 8:00 AM - 8:00 PM
+</p>
+
+</section>
+
+<!-- FLOATING BUTTONS -->
+
+<a
+href="https://wa.me/919080413202"
+target="_blank"
+class="whatsapp-float">
+💬
+</a>
+
+<a
+href="tel:9080413202"
+class="call-float">
+📞
+</a>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>
+Vetrie Numerology
+Jothida Nilayam
+</h3>
+
+<p>
+Su. Selvaganesan
+</p>
+
+<p>
+Professional Astrologer |
+Numerologist |
+Vasthu Expert
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
